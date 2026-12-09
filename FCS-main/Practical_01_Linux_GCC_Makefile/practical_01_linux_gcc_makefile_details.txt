@@ -1,7 +1,7 @@
 PRACTICAL 1
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Yash Raj | Roll No: 2610990035 | Group: G14
+Student: Tanishq Jaswal | Roll No: 2610991060 | Group: G14
 Submitted to: Dr. Deepinder Singh Wadhwa
 
 Title:
