@@ -1,8 +1,8 @@
 #!/bin/bash
 # Practical 9: GitHub Repository Management & Remote Synchronization
 
-# Replace YOUR_USERNAME with your GitHub username (e.g., bhavikasingla81)
-REPO_URL="https://github.com/bhavikasingla81/github-sync-demo.git"
+# Replace YOUR_USERNAME with your GitHub username (e.g., tanishqjaswal1060.git)
+REPO_URL="https://github.com/Tanishq1060/FCS-Practical.git"
 
 # 1. Create and Link Local Repository
 mkdir -p ~/github-sync-demo
